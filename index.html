@@ -144,23 +144,34 @@
 
         <hr class="white">
         
-        <h2 id="guestbook">&gt;&gt; listen</h2>
-        <p>play music here</p>
-        <audio controls>
-  <source src="song.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-        
-        </audio>
-        <audio controls>
-  <source src="song.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
-<audio controls>
-  <source src="song.mp3" type="audio/mpeg">
-  Your browser does not support the audio element.
-</audio>
+        <h2 id="guestbook">&gt;&gt;LISTEN</h2>
+        <p>play our music here</p>
+     <div class="player">
+  <div id="track-name">song 1</div>
+  <button id="play-btn">Play</button>
+  <input type="range" id="seek-bar" value="0" max="100">
+  <span id="time">0:00</span>
+  <audio id="audio" src="song.mp3"></audio>
+       </div>
+       
+<div class="player">
+  <div id="track-name">song 2</div>
+  
+  <button id="play-btn">Play</button>
+  <input type="range" id="seek-bar" value="0" max="100">
+  <span id="time">0:00</span>
+  <audio id="audio" src="song.mp3"></audio>
+</div>
+<div class="player">
+  <div id="track-name">song 3</div>
+  
+  <button id="play-btn">Play</button>
+  <input type="range" id="seek-bar" value="0" max="100">
+  <span id="time">0:00</span>
+  <audio id="audio" src="song.mp3"></audio>
+</div>
 
-        
+       
       </td>
     </tr>
 
